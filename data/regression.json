@@ -1,0 +1,146 @@
+[
+  {
+    "id": "R01",
+    "question": "采购从计划到签约通常经过哪些步骤？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "procurement-1"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R02",
+    "question": "没有预算可以先安排支出吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "budget-1"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R03",
+    "question": "出纳可以同时管会计档案和稽核吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "funds-3"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R04",
+    "question": "清查资产的范围及周期应写进什么制度？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "assets-3"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R05",
+    "question": "库存账与实际数量不同能直接自行报废吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "assets-2"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R06",
+    "question": "只有一部分货款存在争议能扣住全部款项吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "receivables-1"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R07",
+    "question": "中小企业没有约定逾期利率，拖欠款按什么标准计息？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "receivables-3"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R08",
+    "question": "合同对方应先履约却没履约，后履行方有什么权利？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "contracts-3"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R09",
+    "question": "依约履行之外还需履行通知协助保密吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "contracts-2"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R10",
+    "question": "电子发票打印报账后能删除电子文件吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "evoucher-3"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R11",
+    "question": "可用什么免费平台查验数电发票？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "invoice-1"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R12",
+    "question": "哪个账户能标记数电发票已入账？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "invoice-3"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R13",
+    "question": "档案交接清单应由哪些人员签字并保存几份？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "archives-2"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R14",
+    "question": "企业档案到期就可以一键删除吗？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "archives-4"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R15",
+    "question": "需要把XML凭证从接收到归档连起来，标准覆盖什么环节？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "standards-1"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  },
+  {
+    "id": "R16",
+    "question": "银行款项核对不符又无权处理，应向谁报告？",
+    "type": "direct",
+    "expected_chunk_ids": [
+      "reconcile-2"
+    ],
+    "rubric": "核对参考片段；作者自行设计的改写回归题，不是独立盲测。"
+  }
+]

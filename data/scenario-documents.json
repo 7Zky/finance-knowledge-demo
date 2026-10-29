@@ -1,0 +1,86 @@
+[
+  {
+    "id": "demo-a-v1",
+    "title": "示例甲公司付款操作规范（虚构）",
+    "tenant": "示例甲公司",
+    "version": "V1",
+    "status": "active",
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-10-01",
+    "kind": "simulation",
+    "scope": "示例甲公司专用虚构测试，不能用于真实财务操作",
+    "rules": {
+      "threshold": 100,
+      "at_or_below": [
+        "财务经理"
+      ],
+      "above": [
+        "财务经理",
+        "财务负责人"
+      ]
+    },
+    "chunks": [
+      {
+        "id": "demo-a-v1-approval",
+        "heading": "虚构金额与复核路径",
+        "text": "【虚构演示制度】示例甲公司付款金额不超过100万元，由财务经理复核；超过100万元增加财务负责人复核。合同、验收记录及发票或符合制度的凭据需核对齐备。超预算需人工预算调整和审批确认。本例不是真实公司或银行制度。"
+      }
+    ]
+  },
+  {
+    "id": "demo-a-v2",
+    "title": "示例甲公司付款操作规范（虚构）",
+    "tenant": "示例甲公司",
+    "version": "V2",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_to": null,
+    "kind": "simulation",
+    "scope": "示例甲公司专用虚构测试，不能用于真实财务操作",
+    "rules": {
+      "threshold": 50,
+      "at_or_below": [
+        "财务经理"
+      ],
+      "above": [
+        "财务经理",
+        "财务负责人"
+      ]
+    },
+    "chunks": [
+      {
+        "id": "demo-a-v2-approval",
+        "heading": "虚构金额与复核路径",
+        "text": "【虚构演示制度】示例甲公司付款金额不超过50万元，由财务经理复核；超过50万元增加财务负责人复核。合同、验收记录及发票或符合制度的凭据需核对齐备。超预算需人工预算调整和审批确认。本例不是真实公司或银行制度。"
+      }
+    ]
+  },
+  {
+    "id": "demo-b-v1",
+    "title": "示例乙公司付款操作规范（虚构）",
+    "tenant": "示例乙公司",
+    "version": "V1",
+    "status": "active",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "kind": "simulation",
+    "scope": "示例乙公司专用虚构测试，不能用于真实财务操作",
+    "rules": {
+      "threshold": 20,
+      "at_or_below": [
+        "财务经理"
+      ],
+      "above": [
+        "财务经理",
+        "财务负责人"
+      ]
+    },
+    "chunks": [
+      {
+        "id": "demo-b-v1-approval",
+        "heading": "虚构金额与复核路径",
+        "text": "【虚构演示制度】示例乙公司付款金额不超过20万元，由财务经理复核；超过20万元增加财务负责人复核。合同、验收记录及发票或符合制度的凭据需核对齐备。超预算需人工预算调整和审批确认。本例不是真实公司或银行制度。"
+      }
+    ]
+  }
+]

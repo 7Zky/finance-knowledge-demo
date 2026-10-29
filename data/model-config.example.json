@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "generation": { "provider": null, "base_url": null, "model": null, "api_key_env": "FINANCE_LLM_API_KEY", "input_cny_per_million_tokens": null, "output_cny_per_million_tokens": null },
+  "embedding": { "enabled": false, "provider": null, "model": null, "purpose": "可选：文档与问题向量化。按内容哈希缓存，文档不变不重算。" },
+  "budget": { "max_output_tokens": 600, "max_context_characters": 2400, "top_k": 3, "daily_cny_limit": 2, "automatic_retries": 0, "paid_evaluation_requires_explicit_run": true },
+  "comparison": { "same_generation_model": true, "same_output_limit": true, "baseline_retrieval": false, "baseline_repository_access": false, "baseline_web_access": false, "baseline_history": false, "rag_retrieval": true },
+  "note": "待接入配置，不触发调用。2元是拟定每日上限，不是费用预测；服务端预算拦截尚未实现。密钥只放服务端环境变量，禁止填在前端文件中。"
+}
