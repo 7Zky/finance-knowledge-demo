@@ -1,0 +1,8 @@
+{
+  "name": "finance-simple-git-compat",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": "./index.js",
+  "dependencies": {"simple-git-modern": "npm:simple-git@4.3.0"}
+}

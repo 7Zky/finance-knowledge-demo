@@ -1,0 +1,573 @@
+[
+  {
+    "id": "funds",
+    "title": "资金内控：岗位分离与凭证审核（2024修正）",
+    "publisher": "全国人大常委会",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5211790/content.html",
+    "source_title": "中华人民共和国会计法（2024年修正）",
+    "published_at": "2024-06-28",
+    "document_issued_at": "2024-06-28",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "会计法通用要求；不含本企业审批人、金额权限或银行操作菜单；使用2024年修正版，部分基础条款沿用历史规定，并非全部条款于2024年新增",
+    "category": "资金内控",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "国家税务总局政策法规库",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "会计机构内部应当建立稽核制度",
+    "chunks": [
+      {
+        "id": "funds-1",
+        "heading": "第二十五条：资金业务岗位分离",
+        "text": "记账、审批、经办和财物保管人员的职责权限应明确并相互分离、相互制约。重要资金调度的决策和执行也应有相互监督、制约程序。"
+      },
+      {
+        "id": "funds-2",
+        "heading": "第十四条：原始凭证审核",
+        "text": "财务办理会计事项应审核原始凭证。不真实、不合法的原始凭证不予接受，并向单位负责人报告；不准确、不完整的应退回并要求更正、补充。"
+      },
+      {
+        "id": "funds-3",
+        "heading": "第三十五条：出纳岗位限制",
+        "text": "出纳不得兼任稽核、会计档案保管以及收入、支出、费用、债权债务账目的登记工作。具体岗位配置仍需核对本企业制度。"
+      },
+      {
+        "id": "funds-4",
+        "heading": "第二十六条：违法会计事项处理",
+        "text": "会计人员对违反会计法和国家统一会计制度的事项，有权拒绝办理或按职权纠正。单位负责人应保证其依法履职。"
+      }
+    ],
+    "publication_basis": "原文件公布或修正公布日期",
+    "revised_at": "2024-06-28",
+    "replaces_source_url": "https://www.asc.net.cn/News/NewsContent.aspx?NewsID=AEDA7656-8E2C-4B1F-ABCC-45B7C3BDBB12",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "procurement",
+    "title": "央企采购：采购方式与全流程管控（2024）",
+    "publisher": "国务院国资委、国家发展改革委",
+    "source_url": "https://www.gov.cn/zhengce/zhengceku/202408/content_6966835.htm",
+    "source_title": "关于规范中央企业采购管理工作的指导意见（国资发改革规〔2024〕53号）",
+    "published_at": "2024-08-06",
+    "document_issued_at": "2024-07-18",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "针对中央企业采购；不能直接推定为所有民营企业的采购制度；未规定付款附件清单",
+    "category": "采购应付",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "中国政府网",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "合同签订与履行等操作程序和全流程管控要点",
+    "chunks": [
+      {
+        "id": "procurement-1",
+        "heading": "第四部分（一）：采购执行流程",
+        "text": "中央企业采购按程序完成采购计划、采购文件、公告或邀请、供应商评审、确定成交供应商和签订合同等环节；小额零星和应急采购有相应流程安排。"
+      },
+      {
+        "id": "procurement-2",
+        "heading": "第十部分（二）：合同履行与采购制度",
+        "text": "中央企业应制定或修订采购管理制度和实施细则，明确采购计划、采购实施、合同签订与履行的操作程序及全流程管控要点。本文未列统一的采购付款审核附件清单，应补充本企业制度。"
+      },
+      {
+        "id": "procurement-3",
+        "heading": "第二部分：选择采购方式",
+        "text": "依法必须招标的项目应遵守招标要求；在适用范围内，非招标采购可选择询比、竞价、谈判或直接采购。每种方式均有条件，不能为方便付款而随意直接采购。"
+      },
+      {
+        "id": "procurement-4",
+        "heading": "第三部分：供应商管理",
+        "text": "采购寻源和供应商管理应加强信息共享与评价，围绕采购需求及供应商能力选择供应资源；不得以不合理条件排斥潜在供应商。"
+      }
+    ],
+    "replaces_source_url": "https://www.asc.net.cn/Learning/RegulationContent.aspx?RegulationID=c6288d02-81e9-4041-804e-b0639b8751dc",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "budget",
+    "title": "全面预算：无预算不开支与业财协同（2024）",
+    "publisher": "财政部",
+    "source_url": "https://m.mof.gov.cn/zcfb/202412/t20241213_3949609.htm",
+    "source_title": "关于全面深化管理会计应用的指导意见（财会〔2024〕22号）",
+    "published_at": "2024-12-13",
+    "document_issued_at": "2024-11-29",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "管理会计指导意见；没有企业专属预算调整审批人或额度",
+    "category": "预算管理",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "财政部",
+    "source_type": "original",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "建立健全全面预算管理体系，坚持无预算不开支原则",
+    "chunks": [
+      {
+        "id": "budget-1",
+        "heading": "第17项：全面预算与源头管控",
+        "text": "建立健全全面预算管理体系，坚持无预算不开支原则，强化源头和过程管控，增强资源配置能力。不能据此认为预算外付款可以直接办理，具体调整程序需企业制度。"
+      },
+      {
+        "id": "budget-2",
+        "heading": "第8项：预算与经营分析平台",
+        "text": "推进以全面预算、经营分析、合并报告等为核心的一体化平台建设，提高战略执行和资源配置能力；推进司库信息系统建设，提高资金管理效率。"
+      },
+      {
+        "id": "budget-3",
+        "heading": "第17项：成本费用管理",
+        "text": "健全覆盖全员、全要素、全价值链、全生命周期的成本费用管控机制，用数字化手段推动精益化、集约化管理，开展对标管理以降本提质增效。"
+      }
+    ],
+    "replaces_source_url": "https://www.asc.net.cn/Learning/RegulationContent.aspx?RegulationID=CD6B57A1-AE84-4010-AB65-8FD410A44378",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "payments",
+    "title": "款项支付：付款期限与验收约定（2025修订）",
+    "publisher": "国务院",
+    "source_url": "https://www.gov.cn/zhengce/content/202503/content_7015401.htm",
+    "source_title": "保障中小企业款项支付条例（2025年修订，国务院令第802号）",
+    "published_at": "2025-03-24",
+    "document_issued_at": "2025-03-17",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "机关、事业单位及大型企业向中小企业采购付款的法定场景；不含工行菜单及统一企业审批额度",
+    "category": "款项支付",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "中国政府网",
+    "source_type": "original",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "不得约定以收到第三方付款作为向中小企业支付款项的条件",
+    "chunks": [
+      {
+        "id": "payments-1",
+        "heading": "第二、三条：先核对适用主体",
+        "text": "条例适用于机关、事业单位和大型企业采购货物、工程、服务支付中小企业款项。交易双方企业规模按合同订立时确定，不能套用于所有企业间付款。"
+      },
+      {
+        "id": "payments-2",
+        "heading": "第九条：付款期限及例外",
+        "text": "机关事业单位原则上交付后30日内支付，合同另约最长60日。大型企业原则上交付后60日内支付；另约应符合行业规范和交易习惯，不得以收到第三方款项作为付款条件。法律等另有规定或进度、定期结算的，需核对条文例外及起算点。"
+      },
+      {
+        "id": "payments-3",
+        "heading": "第十条：验收及付款起算",
+        "text": "约定验收合格作为付款条件时，付款期限从验收合格起算；合同应约定明确合理的验收期限。买方拖延验收的，从约定验收期限届满起算，不能无限拖延。"
+      },
+      {
+        "id": "payments-4",
+        "heading": "第十一、十四条：付款方式与内部流程",
+        "text": "非现金支付方式应在合同中明确合理约定，不得强迫中小企业接受，也不得借此变相延长账期；不得仅以履行内部付款流程等条文列明理由拒付或迟付。"
+      }
+    ]
+  },
+  {
+    "id": "receivables",
+    "title": "应收款项：争议款、确权与逾期利息（2025修订）",
+    "publisher": "国务院",
+    "source_url": "https://www.gov.cn/zhengce/content/202503/content_7015401.htm",
+    "source_title": "保障中小企业款项支付条例（2025年修订，国务院令第802号）",
+    "published_at": "2025-03-24",
+    "document_issued_at": "2025-03-17",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "与款项支付主题摘自同一条例的不同条款；限适用主体，不提供坏账核销或具体案件结论",
+    "category": "销售应收",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "中国政府网",
+    "source_type": "original",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "对于无争议部分应当履行及时付款义务",
+    "chunks": [
+      {
+        "id": "receivables-1",
+        "heading": "第十五条：争议不影响无争议款支付",
+        "text": "交易部分存在争议但不影响其余部分履行时，对无争议部分仍应及时付款。不能因局部争议拖延全部货款。"
+      },
+      {
+        "id": "receivables-2",
+        "heading": "第十六条：应收账款融资确权",
+        "text": "中小企业以应收账款融资时，机关、事业单位和大型企业应从提出确权请求之日起30日内确认债权债务关系。此期限是融资确权期限，并非所有货款付款期限。"
+      },
+      {
+        "id": "receivables-3",
+        "heading": "第十七条：逾期利息",
+        "text": "迟延支付中小企业款项应支付逾期利息；有约定时利率不得低于订约时一年期贷款市场报价利率，未约定按每日万分之五。适用前须核对主体、合同和相关事实。"
+      }
+    ],
+    "replaces_source_url": "https://www.asc.net.cn/Learning/RegulationContent.aspx?RegulationID=A64B96D5-B491-497E-8B63-3C738FC96ADD",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "assets",
+    "title": "资产存货：账实核对与差异处理（2024修正）",
+    "publisher": "全国人大常委会",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5211790/content.html",
+    "source_title": "中华人民共和国会计法（2024年修正）",
+    "published_at": "2024-06-28",
+    "document_issued_at": "2024-06-28",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "会计法通用资产核对要求；不提供固定资产卡片字段、存货报废权限或统一年度盘点日；使用2024年修正版，部分基础条款沿用历史规定，并非全部条款于2024年新增",
+    "category": "资产存货",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "国家税务总局政策法规库",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "财产清查的范围、期限和组织程序应当明确",
+    "chunks": [
+      {
+        "id": "assets-1",
+        "heading": "第十七条：资产账实核对",
+        "text": "单位应定期将会计账簿与实物、款项及有关资料核对，保证账实、账证、账账、账表相符。本文没有规定统一的存货年度盘点日期。"
+      },
+      {
+        "id": "assets-2",
+        "heading": "第二十七条：盘点差异处理",
+        "text": "发现账簿与实物、款项或有关资料不相符时，按国家统一会计制度，在权限内及时处理；无权处理的应立即报告单位负责人，请求查明原因并处理，不能擅自核销或报废。"
+      },
+      {
+        "id": "assets-3",
+        "heading": "第二十五条：清查范围和程序",
+        "text": "内部会计监督制度应明确财产清查的范围、期限和组织程序，并明确重要资产处置决策与执行的监督制约程序。具体资产卡片字段和盘点安排需另查企业制度。"
+      }
+    ],
+    "publication_basis": "原文件公布或修正公布日期",
+    "revised_at": "2024-06-28",
+    "replaces_source_url": "https://www.asc.net.cn/Learning/RegulationContent.aspx?RegulationID=0E866901-D7BF-419E-AF5D-E3260A357CD2",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "contracts",
+    "title": "合同履行：约定义务与履行顺序（2020）",
+    "publisher": "全国人民代表大会",
+    "source_url": "https://www.cac.gov.cn/2020-06/01/c_15925617772683192.htm",
+    "source_title": "中华人民共和国民法典·合同编（2020年）",
+    "published_at": "2020-05-28",
+    "document_issued_at": "2020-05-28",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "民法典合同编一般规则；具体合同争议需结合合同与事实；不提供企业内部用印和授权流程",
+    "category": "合同管理",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "中央网信办（新华社全文）",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "当事人应当按照约定全面履行自己的义务",
+    "chunks": [
+      {
+        "id": "contracts-1",
+        "heading": "第五百零二条：合同生效的一般规则",
+        "text": "依法成立的合同一般自成立时生效，法律另有规定或当事人另有约定除外；需要办理批准手续的，还应核对批准与报批义务的相关规则。"
+      },
+      {
+        "id": "contracts-2",
+        "heading": "第五百零九条：依约履行",
+        "text": "合同当事人应按约全面履行义务，遵循诚信原则，结合合同性质、目的及交易习惯履行通知、协助、保密等义务。不能仅凭摘要判定某笔款项应付或可拒付。"
+      },
+      {
+        "id": "contracts-3",
+        "heading": "第五百二十五、五百二十六条：履行顺序与抗辩",
+        "text": "互负债务时应先核对是否约定履行顺序。无先后顺序时适用同时履行规则；存在先履行义务而对方未履行或履行不合约定时，后履行方可按条文条件拒绝相应履行请求，并非任意拒付全部款项。"
+      },
+      {
+        "id": "contracts-4",
+        "heading": "第四百九十条：书面合同成立",
+        "text": "采用合同书形式订约，一般在当事人签名、盖章或按指印时成立；签署前一方已履行主要义务且对方接受时也可成立。企业用印审批和代签授权仍须对应制度。"
+      }
+    ],
+    "publication_basis": "原文件公布或修正公布日期",
+    "replaces_source_url": "https://www.asc.net.cn/Learning/RegulationContent.aspx?RegulationID=C0D41C51-21B8-4A43-A67D-F6050BC3B5EF",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "evoucher",
+    "title": "电子凭证：报销入账与电子原件保存",
+    "publisher": "财政部、国家档案局；中国会计学会转载",
+    "source_title": "关于规范电子会计凭证报销入账归档的通知（财会〔2020〕6号）",
+    "published_at": "2020-03-23",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "电子凭证报销归档通用要求；不含本企业报销金额及审批流程",
+    "parse_status": "curated_summary",
+    "chunks": [
+      {
+        "id": "evoucher-1",
+        "heading": "第一、二项：范围与效力",
+        "text": "电子会计凭证包括从外部接收的电子发票、财政电子票据、电子客票及银行电子回单等；来源合法、真实的电子凭证与纸质凭证具有同等法律效力。"
+      },
+      {
+        "id": "evoucher-2",
+        "heading": "第三项：仅电子形式报销归档的条件",
+        "text": "仅用电子凭证报销、入账及归档，需要同时满足合法真实、传输存储安全可发现篡改、核算系统可读取元数据并有审签及防重复入账控制，以及符合档案管理要求等条件。"
+      },
+      {
+        "id": "evoucher-3",
+        "heading": "第四项：纸质打印件与电子凭证",
+        "text": "采用电子凭证的纸质打印件作为报销入账归档依据时，必须同时保存生成打印件的电子凭证。只留纸件不足以满足该要求。"
+      },
+      {
+        "id": "evoucher-4",
+        "heading": "第五项：电子档案与纸质保存",
+        "text": "符合档案要求的电子会计档案与纸质档案具有同等效力；除法律、行政法规另有规定外，电子会计档案可不另以纸质形式保存。"
+      }
+    ],
+    "category": "电子凭证",
+    "source_host": "中国会计学会（通知转载）",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS GET返回HTTP 200，核对正文及原文件日期；转载日期不作为原发布或修订日期。",
+    "retrieved_at": "2026-10-27",
+    "version": "公开资料摘要 · 2026-10-27",
+    "content_revision": "2026-10-27-recent-v1",
+    "source_url": "https://www.asc.net.cn/News/NewsContent.aspx?NewsID=3397A169-73C8-4840-AA61-4AA98444588C&PageCode=MENU_AW",
+    "verified_excerpt": "必须同时保存打印该纸质件的电子会计凭证"
+  },
+  {
+    "id": "invoice",
+    "title": "数电发票：查验、入账标识与红冲（2024）",
+    "publisher": "国家税务总局",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5236067/content.html",
+    "source_title": "国家税务总局关于推广应用全面数字化电子发票的公告（2024年第11号）",
+    "published_at": "2024-11-12",
+    "document_issued_at": "2024-11-12",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "2024年第11号公告；不计算具体税额，不将入账标识等同于企业已完成查重或审批",
+    "category": "发票管理",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "国家税务总局政策法规库",
+    "source_type": "original",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "可以通过税务数字账户，对数电发票入账与否打上标识",
+    "chunks": [
+      {
+        "id": "invoice-1",
+        "heading": "第一、十一项：效力与免费查验",
+        "text": "数电发票与纸质发票具有同等法律效力。可以通过电子发票服务平台或全国增值税发票查验平台免费查验信息；打印件的归档要求另查电子凭证规定。"
+      },
+      {
+        "id": "invoice-2",
+        "heading": "第八项：用途确认与红冲",
+        "text": "销售退回、开票有误、服务中止或销售折让等需按规定红冲。蓝字发票已用途确认或入账确认的，一般须对方确认信息后由开票方开红字发票；未确认、出口退税等特殊情形需按原条款分别核对，不能一概直接红冲。"
+      },
+      {
+        "id": "invoice-3",
+        "heading": "第十一项：查询下载与入账标识",
+        "text": "通过自有税务数字账户或个人所得税APP可免费查询、下载、打印、导出开具或接收的数电发票；税务数字账户可标记是否入账。入账标识可辅助核对，不能代替企业防重复入账控制。"
+      }
+    ],
+    "publication_basis": "原文件公布或修正公布日期",
+    "replaces_source_url": "https://www.asc.net.cn/News/NewsContent.aspx?NewsID=9A2A96A6-48B2-421B-BE62-4F28707A8932&PageCode=MENU_BC",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "archives",
+    "title": "企业档案：移交、借阅与到期鉴定（2023）",
+    "publisher": "国家档案局",
+    "source_url": "https://www.saac.gov.cn/daj/xzfgk/202309/12176c4c839b4d8cb972724d67f10b37.shtml",
+    "source_title": "企业档案管理规定（国家档案局令第21号）",
+    "published_at": "2023-08-08",
+    "document_issued_at": "2023-08-08",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "企业档案一般管理规则；会计档案专项保管期限须结合相应制度，不套用一般档案期限",
+    "category": "会计档案",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "国家档案局",
+    "source_type": "original",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "履行档案查阅、复制、借出审批和登记手续",
+    "chunks": [
+      {
+        "id": "archives-1",
+        "heading": "第二十六条：归档质量",
+        "text": "归档文件材料应真实、完整、准确，签字盖章手续完备。应归档原件；以复制件归档的，应注明原因和原件存放地点。"
+      },
+      {
+        "id": "archives-2",
+        "heading": "第三十四条：档案移交清单",
+        "text": "形成部门移交档案前编制交接清单，包含题名、年度、卷件号、页数、保管期限、密级等。交接双方逐项核对后，由经办人、负责人签名（盖章）；清单一式两份并永久保存。"
+      },
+      {
+        "id": "archives-3",
+        "heading": "第四十七条：查阅复制借出",
+        "text": "档案查阅、复制、借出应履行审批和登记；网上利用应进行身份认证和权限控制。企业档案一般不得对外借出，确需借出应按规定手续，并在期限内归还。"
+      },
+      {
+        "id": "archives-4",
+        "heading": "第四十三、四十四条：到期鉴定与销毁",
+        "text": "档案到保管期限应先鉴定，需继续保存的重新划定期限；无保存价值的按程序审批销毁清册，由档案部门组织并会同业务部门监销，销毁清册永久保存。期满不代表可以直接删除。"
+      }
+    ],
+    "publication_basis": "原文件公布或修正公布日期",
+    "replaces_source_url": "https://www.acas.ac.cn/ywzd/zdgf/zcfg/201512/t20151224_7174076.html",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  },
+  {
+    "id": "standards",
+    "title": "电子凭证数据标准：系统适配与无纸化",
+    "publisher": "财政部等九部门；中国科学院档案馆转载",
+    "source_title": "关于推广应用电子凭证会计数据标准的通知（财会〔2025〕9号）",
+    "published_at": "2025-05-19",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "2025年通知的流程与技术方向；转载页2026-05-20，不作为政策成文或生效日期",
+    "parse_status": "curated_summary",
+    "chunks": [
+      {
+        "id": "standards-1",
+        "heading": "第一部分：结构化数据与全流程处理",
+        "text": "电子凭证数据标准为会计信息化提供结构化数据规范，支持XML、XBRL等数据，衔接接收、验签或验真、解析、报销、入账及归档。"
+      },
+      {
+        "id": "standards-2",
+        "heading": "第三部分（一）：标准支持的凭证种类",
+        "text": "通知列举数电发票、电子客票、财政电子票据、银行电子回单、银行电子对账单等。仅有一张PDF图片不代表已包含符合标准的结构化数据。"
+      },
+      {
+        "id": "standards-3",
+        "heading": "第三部分（三）：系统适配路径",
+        "text": "有报销、核算、档案系统基础的单位，应结合信息化水平开展适配，可使用财政部免费工具包或自主开发工具，稳步推进凭证全流程无纸化。"
+      },
+      {
+        "id": "standards-4",
+        "heading": "第二部分：软件升级与适配",
+        "text": "通知要求单位及服务商的会计软件，自两项相关规范施行之日起三年内完成适配升级。不能把转载日期当作这三年期限的起点。"
+      }
+    ],
+    "category": "会计信息化",
+    "source_host": "中国科学院档案馆（国家档案局来源转载）",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS GET返回HTTP 200，核对正文及原文件日期；转载日期不作为原发布或修订日期。",
+    "retrieved_at": "2026-10-27",
+    "version": "公开资料摘要 · 2026-10-27",
+    "content_revision": "2026-10-27-recent-v1",
+    "source_url": "https://www.acas.ac.cn/xwdt/xydt/202605/t20260520_8207214.html",
+    "document_issued_at": "2025-05-09",
+    "reprint_published_at": "2026-05-20",
+    "verified_excerpt": "电子凭证会计数据标准为电子凭证会计信息化处理"
+  },
+  {
+    "id": "reconcile",
+    "title": "账务核对：核对范围与差异报告（2024修正）",
+    "publisher": "全国人大常委会",
+    "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5211790/content.html",
+    "source_title": "中华人民共和国会计法（2024年修正）",
+    "published_at": "2024-06-28",
+    "document_issued_at": "2024-06-28",
+    "effective_from": null,
+    "effective_to": null,
+    "version": "公开资料摘要 · 2026-10-27",
+    "status": "reference",
+    "kind": "public_summary",
+    "scope": "会计法通用核对要求，与资金和资产主题共享同一版本来源；不含银行专属回执期限或网银操作路径；使用2024年修正版，部分基础条款沿用历史规定，并非全部条款于2024年新增",
+    "category": "银企对账",
+    "retrieved_at": "2026-10-27",
+    "parse_status": "curated_summary",
+    "source_host": "国家税务总局政策法规库",
+    "source_type": "reprint",
+    "source_checked_at": "2026-10-27",
+    "source_access": "live_content",
+    "source_check_note": "本次本机HTTPS请求返回HTTP 200，并逐条核读相关正文；发布日期按所用文件版本记录，不以近期转载替代旧文件日期。",
+    "content_revision": "2026-10-27-recent-v1",
+    "verified_excerpt": "会计账簿记录与实物及款项的实有数额相符",
+    "chunks": [
+      {
+        "id": "reconcile-1",
+        "heading": "第十七条：款项与账簿定期核对",
+        "text": "单位应定期将会计账簿记录与款项实有数额及有关资料核对，同时核对账证、账账和账表一致性。银行账户对账操作及频率还须结合开户协议与单位制度。"
+      },
+      {
+        "id": "reconcile-2",
+        "heading": "第二十七条：对账不符时的处理",
+        "text": "账簿与款项等资料不符时，依国家统一会计制度按职权及时处理，无权处理应立即报告单位负责人，请求查明原因并处理。不可仅为对平账目随意调整记录。"
+      },
+      {
+        "id": "reconcile-3",
+        "heading": "第十五条：账簿更正",
+        "text": "账簿记录有错误、隔页、缺号、跳行时，应按国家统一会计制度规定的方法更正，并由会计人员及会计机构负责人在更正处盖章。"
+      },
+      {
+        "id": "reconcile-4",
+        "heading": "来源范围：不推定银行回执期限",
+        "text": "本资料未规定工行对账单送达后30日反馈、多个渠道以首次回执为准等银行合同条款。需要回答银行专属要求时，应补充有明确版本和日期的银行协议或操作手册。"
+      }
+    ],
+    "publication_basis": "原文件公布或修正公布日期",
+    "revised_at": "2024-06-28",
+    "replaces_source_url": "https://media.icbc.com.cn/agreement/1210435869530652672.html",
+    "source_change_note": "按2019年及以后公开发布或修订的版本替换旧资料，正文及评测同步重写；不视作旧文换链接。"
+  }
+]

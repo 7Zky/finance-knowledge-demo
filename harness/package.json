@@ -1,0 +1,30 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite build && node server.js",
+    "start": "node server.js",
+    "check": "node test.js",
+    "build": "vite build",
+    "pages": "vite build --mode pages --base ./ --outDir ../demo --emptyOutDir"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "node-llama-cpp": "3.14.5",
+    "prettier": "^3.10.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "simple-git": "file:./git-compat",
+    "simple-git-modern": "npm:simple-git@4.3.0",
+    "vite": "^6.4.6",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "tar": "8.1.12",
+    "cmake-js": "8.0.1",
+    "simple-git": "$simple-git"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "private": true
+}
